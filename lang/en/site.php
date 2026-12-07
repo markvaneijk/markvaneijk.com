@@ -20,8 +20,8 @@ return [
     ],
 
     'meta' => [
-        'tagline' => 'Laravel Developer from Nijmegen, Netherlands',
-        'description' => 'Mark van Eijk is a full-stack Laravel developer and entrepreneur from Nijmegen, the Netherlands, working with Laravel, React, Inertia and Tailwind CSS.',
+        'tagline' => 'AI Engineer from Nijmegen, Netherlands',
+        'description' => 'Mark van Eijk is an AI engineer and entrepreneur from Nijmegen, the Netherlands, working with Laravel, React, Inertia and Tailwind CSS.',
     ],
 
     'theme' => [
@@ -36,11 +36,11 @@ return [
     ],
 
     'home' => [
-        'description' => "Hi, I'm Mark van Eijk — a full-stack Laravel developer and entrepreneur from Nijmegen, the Netherlands. I build with Laravel, React, Inertia and Tailwind CSS.",
-        'tagline' => 'Full-stack Laravel developer & entrepreneur from Nijmegen, the Netherlands.',
+        'description' => "Hi, I'm Mark van Eijk — an AI engineer and entrepreneur from Nijmegen, the Netherlands. I build with Laravel, React, Inertia and Tailwind CSS.",
+        'tagline' => 'AI engineer & entrepreneur from Nijmegen, the Netherlands.',
         'about_heading' => 'About Mark van Eijk',
         'about' => [
-            'stack' => 'Mark van Eijk is a full-stack Laravel developer and entrepreneur from Nijmegen, the Netherlands. He has been building for the web for more than a decade and works across the entire stack: solid back ends in <a href="https://laravel.com" rel="noopener" target="_blank" class="t-link">Laravel</a> and PHP, interactive front ends with React, Inertia.js and Tailwind CSS, and the infrastructure that keeps it all running.',
+            'stack' => 'Mark van Eijk is an AI engineer and entrepreneur from Nijmegen, the Netherlands. He has been building for the web for more than a decade and works across the entire stack: solid back ends in <a href="https://laravel.com" rel="noopener" target="_blank" class="t-link">Laravel</a> and PHP, interactive front ends with React, Inertia.js and Tailwind CSS, and the infrastructure that keeps it all running.',
             'work' => 'Mark works at <a href="https://ux.nl" rel="noopener" target="_blank" class="t-link">UX</a> and is currently building <a href="https://rocketee.rs" rel="noopener" target="_blank" class="t-link">Rocketeers</a>. He cares about developer experience, performance and simple solutions to complicated problems, and shares as much of his work as possible as open source on <a href="https://github.com/markvaneijk" rel="noopener" target="_blank" class="t-link">GitHub</a> — including this website.',
             'writing' => 'He writes about Laravel, PHP and modern web development in his <a href=":posts" class="t-link">posts</a>, and he is available for new projects. The fastest way to reach him is by e-mail, or through X and LinkedIn.',
         ],
@@ -120,7 +120,7 @@ return [
 
     /** The JSON-LD in the head, which search engines read in this language too. */
     'schema' => [
-        'job_title' => 'Laravel Developer',
-        'description' => 'Full-stack Laravel developer and entrepreneur from Nijmegen, the Netherlands.',
+        'job_title' => 'AI Engineer',
+        'description' => 'AI engineer and entrepreneur from Nijmegen, the Netherlands.',
     ],
 ];
