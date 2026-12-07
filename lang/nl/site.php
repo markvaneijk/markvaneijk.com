@@ -16,8 +16,8 @@ return [
     ],
 
     'meta' => [
-        'tagline' => 'Laravel developer uit Nijmegen',
-        'description' => 'Mark van Eijk is een full-stack Laravel-developer en ondernemer uit Nijmegen. Hij werkt met Laravel, React, Inertia en Tailwind CSS.',
+        'tagline' => 'AI-engineer uit Nijmegen',
+        'description' => 'Mark van Eijk is een AI-engineer en ondernemer uit Nijmegen. Hij werkt met Laravel, React, Inertia en Tailwind CSS.',
     ],
 
     'theme' => [
@@ -32,11 +32,11 @@ return [
     ],
 
     'home' => [
-        'description' => 'Hoi, ik ben Mark van Eijk — full-stack Laravel-developer en ondernemer uit Nijmegen. Ik bouw met Laravel, React, Inertia en Tailwind CSS.',
-        'tagline' => 'Full-stack Laravel-developer & ondernemer uit Nijmegen.',
+        'description' => 'Hoi, ik ben Mark van Eijk — AI-engineer en ondernemer uit Nijmegen. Ik bouw met Laravel, React, Inertia en Tailwind CSS.',
+        'tagline' => 'AI-engineer & ondernemer uit Nijmegen.',
         'about_heading' => 'Over Mark van Eijk',
         'about' => [
-            'stack' => 'Mark van Eijk is een full-stack Laravel-developer en ondernemer uit Nijmegen. Hij bouwt al meer dan tien jaar voor het web en werkt over de volle breedte van de stack: stevige back-ends in <a href="https://laravel.com" rel="noopener" target="_blank" class="t-link">Laravel</a> en PHP, interactieve front-ends met React, Inertia.js en Tailwind CSS, en de infrastructuur die het geheel draaiende houdt.',
+            'stack' => 'Mark van Eijk is een AI-engineer en ondernemer uit Nijmegen. Hij bouwt al meer dan tien jaar voor het web en werkt over de volle breedte van de stack: stevige back-ends in <a href="https://laravel.com" rel="noopener" target="_blank" class="t-link">Laravel</a> en PHP, interactieve front-ends met React, Inertia.js en Tailwind CSS, en de infrastructuur die het geheel draaiende houdt.',
             'work' => 'Mark werkt bij <a href="https://ux.nl" rel="noopener" target="_blank" class="t-link">UX</a> en bouwt op dit moment aan <a href="https://rocketee.rs" rel="noopener" target="_blank" class="t-link">Rocketeers</a>. Hij geeft om developer experience, performance en eenvoudige oplossingen voor ingewikkelde problemen, en deelt zo veel mogelijk van zijn werk als open source op <a href="https://github.com/markvaneijk" rel="noopener" target="_blank" class="t-link">GitHub</a> — waaronder deze website.',
             'writing' => 'Over Laravel, PHP en modern webdevelopment schrijft hij in zijn <a href=":posts" class="t-link">berichten</a>, en hij is beschikbaar voor nieuwe projecten. Hij is het snelst per e-mail te bereiken, of via X en LinkedIn.',
         ],
@@ -113,7 +113,7 @@ return [
     ],
 
     'schema' => [
-        'job_title' => 'Laravel-developer',
-        'description' => 'Full-stack Laravel-developer en ondernemer uit Nijmegen.',
+        'job_title' => 'AI-engineer',
+        'description' => 'AI-engineer en ondernemer uit Nijmegen.',
     ],
 ];

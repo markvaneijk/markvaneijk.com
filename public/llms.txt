@@ -1,11 +1,11 @@
 # Mark van Eijk
 
-> Mark van Eijk is a full-stack Laravel developer and entrepreneur from Nijmegen, the Netherlands. He builds with Laravel, React, Inertia and Tailwind CSS, works at UX (ux.nl) and is building Rocketeers (rocketee.rs).
+> Mark van Eijk is an AI engineer and entrepreneur from Nijmegen, the Netherlands. He builds with Laravel, React, Inertia and Tailwind CSS, works at UX (ux.nl) and is building Rocketeers (rocketee.rs).
 
 ## Key facts
 
 - Name: Mark van Eijk
-- Role: Full-stack Laravel developer, entrepreneur
+- Role: AI engineer, entrepreneur
 - Location: Nijmegen, the Netherlands
 - Primary stack: Laravel, PHP, React, Inertia.js, Tailwind CSS
 - Company: UX (https://ux.nl)

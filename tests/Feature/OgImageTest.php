@@ -25,7 +25,7 @@ class OgImageTest extends TestCase
 
         $this->assertSame('Mark van Eijk', $parameters['title']);
         $this->assertSame('/', $parameters['path']);
-        $this->assertStringStartsWith("Hi, I'm Mark van Eijk — a full-stack Laravel developer", $parameters['description']);
+        $this->assertStringStartsWith("Hi, I'm Mark van Eijk — an AI engineer", $parameters['description']);
         $this->assertArrayHasKey('signature', $parameters, 'The image URL should be signed; the route turns away anything else.');
     }
 

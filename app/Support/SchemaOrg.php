@@ -34,7 +34,7 @@ class SchemaOrg
                 'name' => 'UX',
                 'url' => 'https://ux.nl',
             ],
-            'knowsAbout' => ['Laravel', 'PHP', 'React', 'Inertia', 'Tailwind CSS'],
+            'knowsAbout' => ['Artificial Intelligence', 'Laravel', 'PHP', 'React', 'Inertia', 'Tailwind CSS'],
             'sameAs' => [
                 'https://github.com/markvaneijk',
                 'https://x.com/markvaneijk',

@@ -24,7 +24,7 @@ class LocalizedSiteTest extends TestCase
 
         $response->assertOk();
         $response->assertSee('<html lang="nl">', false);
-        $response->assertSee('Full-stack Laravel-developer &amp; ondernemer uit Nijmegen.', false);
+        $response->assertSee('AI-engineer &amp; ondernemer uit Nijmegen.', false);
         $response->assertSee('BESCHIKBAAR VOOR PROJECTEN');
         $response->assertSee('de oudste stad van Nederland');
         $response->assertDontSee('AVAILABLE FOR PROJECTS');
@@ -36,7 +36,7 @@ class LocalizedSiteTest extends TestCase
 
         $response->assertOk();
         $response->assertSee('<html lang="en">', false);
-        $response->assertSee('Full-stack Laravel developer &amp; entrepreneur from Nijmegen, the Netherlands.', false);
+        $response->assertSee('AI engineer &amp; entrepreneur from Nijmegen, the Netherlands.', false);
         $response->assertSee('AVAILABLE FOR PROJECTS');
         $response->assertDontSee('BESCHIKBAAR VOOR PROJECTEN');
     }
@@ -137,8 +137,8 @@ class LocalizedSiteTest extends TestCase
     /** Rich results are read in the language of the page that carries them. */
     public function test_the_structured_data_speaks_the_language_of_the_page(): void
     {
-        $this->get('https://markvaneijk.nl/')->assertSee('"jobTitle": "Laravel-developer"', false);
-        $this->get('https://markvaneijk.com/')->assertSee('"jobTitle": "Laravel Developer"', false);
+        $this->get('https://markvaneijk.nl/')->assertSee('"jobTitle": "AI-engineer"', false);
+        $this->get('https://markvaneijk.com/')->assertSee('"jobTitle": "AI Engineer"', false);
     }
 
     public function test_the_feed_declares_the_language_it_is_written_in(): void
